@@ -1,10 +1,23 @@
 import { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, User, LogOut } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Link } from 'react-router-dom';
+import { useAuth } from '@/hooks/useAuth';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from '@/components/ui/dropdown-menu';
 import logo from '@/assets/mibitech-logo.png';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { user, signOut } = useAuth();
+
+  const handleSignOut = async () => {
+    await signOut();
+  };
 
   const navItems = [
     { name: 'Soluções', href: '#solucoes' },
@@ -39,9 +52,26 @@ const Header = () => {
 
           {/* CTA Button - Desktop */}
           <div className="hidden md:block">
-            <Button variant="hero" className="shadow-lg">
-              Solicitar Consultoria
-            </Button>
+            {user ? (
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="outline" className="gap-2">
+                    <User className="h-4 w-4" />
+                    Minha Conta
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end">
+                  <DropdownMenuItem onClick={handleSignOut} className="gap-2">
+                    <LogOut className="h-4 w-4" />
+                    Sair
+                  </DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
+            ) : (
+              <Button variant="hero" className="shadow-lg" asChild>
+                <Link to="/auth">Entrar</Link>
+              </Button>
+            )}
           </div>
 
           {/* Mobile Menu Button */}
@@ -67,9 +97,20 @@ const Header = () => {
                   {item.name}
                 </a>
               ))}
-              <Button variant="hero" className="mt-4 shadow-lg">
-                Solicitar Consultoria
-              </Button>
+              {user ? (
+                <Button 
+                  variant="outline" 
+                  className="mt-4 gap-2"
+                  onClick={handleSignOut}
+                >
+                  <LogOut className="h-4 w-4" />
+                  Sair
+                </Button>
+              ) : (
+                <Button variant="hero" className="mt-4 shadow-lg" asChild>
+                  <Link to="/auth" onClick={() => setIsMenuOpen(false)}>Entrar</Link>
+                </Button>
+              )}
             </nav>
           </div>
         )}
