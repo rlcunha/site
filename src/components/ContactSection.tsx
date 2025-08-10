@@ -15,19 +15,19 @@ const ContactSection = () => {
     {
       icon: Phone,
       title: 'Telefone',
-      value: '+55 (11) 9 9999-9999',
+      value: '+55 (11) 9 9857-1355',
       description: 'Seg-Sex: 8h às 18h'
     },
     {
       icon: MessageCircle,
       title: 'WhatsApp',
-      value: '+55 (11) 9 9999-9999',
+      value: '+55 (11) 9 9857-1355',
       description: 'Atendimento imediato'
     },
     {
       icon: MapPin,
       title: 'Endereço',
-      value: 'São Paulo, SP - Brasil',
+      value: 'Praça Raul Leme, 6 - Centro - Bragança Paulista, SP - Brasil',
       description: 'Atendimento presencial'
     }
   ];
@@ -144,14 +144,14 @@ const ContactSection = () => {
                     <label className="block text-sm font-medium mb-2">Email *</label>
                     <Input 
                       type="email"
-                      placeholder="seu@email.com"
+                      placeholder="mibitechsolucoes@gmail.com"
                       className="border-border focus:border-primary"
                     />
                   </div>
                   <div>
                     <label className="block text-sm font-medium mb-2">Telefone</label>
                     <Input 
-                      placeholder="+55 (11) 99999-9999"
+                      placeholder="+55 (11) 99857-1355"
                       className="border-border focus:border-primary"
                     />
                   </div>
