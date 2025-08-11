@@ -20,12 +20,19 @@ No arquivo `docker-compose.yml`, altere a linha:
 ```
 Substitua `seudominio.com` pelo seu domínio real.
 
-### 3. Build e deploy com Docker Compose
+
+### 3. Build da imagem Docker
 ```sh
-docker compose up -d --build
+docker build -t site:latest .
 ```
 
-### 4. Acesse o site
+### 4. Deploy com Docker Compose
+```sh
+docker compose up -d
+```
+
+
+### 5. Acesse o site
 Abra o navegador e acesse: https://seudominio.com
 
 ---
@@ -40,7 +47,8 @@ Abra o navegador e acesse: https://seudominio.com
 ## Comandos úteis
 - Subir/atualizar o site:
   ```sh
-  docker compose up -d --build
+  docker build -t site:latest .
+  docker compose up -d
   ```
 - Parar o site:
   ```sh
