@@ -20,7 +20,7 @@ const Header = () => {
   };
 
   const navItems = [
-    { name: 'Inicio', href: '#', scrollToTop: true },
+    { name: 'Inicio1', href: '#', scrollToTop: true },
     { name: 'Soluções', href: '#solucoes' },
     { name: 'Consultoria', href: '#consultoria' },
     { name: 'IA & Automação', href: '#ia-automacao' },
