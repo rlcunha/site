@@ -20,7 +20,7 @@ const Header = () => {
   };
 
   const navItems = [
-    { name: 'Inicio1', href: '#', scrollToTop: true },
+    { name: 'Inicio', href: '#', scrollToTop: true },
     { name: 'Soluções', href: '#solucoes' },
     { name: 'Consultoria', href: '#consultoria' },
     { name: 'IA & Automação', href: '#ia-automacao' },
@@ -35,7 +35,7 @@ const Header = () => {
           {/* Logo */}
           <div className="flex items-center space-x-2">
             <img src={logo} alt="Mibitech Soluções Digitais" className="h-8 w-8" />
-            <span className="text-xl font-bold gradient-text">Mibitech</span>
+            <span className="text-xl font-bold gradient-text">Mibitech Soluções Digitais</span>
           </div>
 
           {/* Desktop Navigation */}
