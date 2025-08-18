@@ -9,7 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import logo from '@/assets/mibitech-logo.png';
+import logo from '@/assets/MbitechSemTexto.png';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
