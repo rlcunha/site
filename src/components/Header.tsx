@@ -34,7 +34,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex items-center space-x-2">
-            <img src={logo} alt="Mibitech" className="h-8 w-8" />
+            <img src={logo} alt="Mibitech Soluções Digitais" className="h-8 w-8" />
             <span className="text-xl font-bold gradient-text">Mibitech</span>
           </div>
 
