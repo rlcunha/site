@@ -3,6 +3,7 @@ FROM node:20-alpine AS build
 WORKDIR /app
 COPY package*.json ./
 COPY bun.lockb ./
+COPY src/assets/ ./src/assets/       
 RUN npm install
 COPY . .
 RUN npm run build
